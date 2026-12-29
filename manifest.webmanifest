@@ -1,10 +1,10 @@
 {
- "name": "Mahin’s Balloon Wiz Events",
- "short_name": "Balloon Wiz",
+ "name": "The House of MAHINS",
+ "short_name": "MAHINS",
  "start_url": "/",
  "display": "browser",
  "background_color": "#ffffff",
- "theme_color": "#e91e63",
+ "theme_color": "#5a2208",
  "icons": [
   {
    "src": "icon-192.png",
